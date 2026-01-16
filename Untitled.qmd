@@ -1,0 +1,13 @@
+---
+title: "life_exp_26"
+format: html
+editor: visual
+---
+
+## Quarto
+
+```{r}
+library(tidyverse)
+library(gapminder)
+
+```
